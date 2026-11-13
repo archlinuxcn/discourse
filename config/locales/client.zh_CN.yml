@@ -9485,10 +9485,10 @@ zh_CN:
         default_text_language: "默认文本 · %{language}"
         value_label: "您的文本 · %{language}"
         invalid_title: "无效的插值占位符"
-        invalid_description: "此文本使用无法识别的占位符。使用下面可用的插值键。"
+        invalid_description: "此文本使用无法识别的占位符。请使用下面可用的插值键。"
         status:
-          customized: "定制"
-          unknown: "未知的基准"
+          customized: "已定制"
+          unknown: "基线未知"
           outdated: "过期"
           invalid: "无效"
         title: "网站文本"
