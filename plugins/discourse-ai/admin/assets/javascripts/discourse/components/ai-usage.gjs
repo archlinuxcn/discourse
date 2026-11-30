@@ -184,9 +184,9 @@ export default class AiUsage extends Component {
           if (this.data.period === "hour") {
             return date.format("HH:00");
           } else if (this.data.period === "day") {
-            return date.format("DD-MMM");
+            return date.format("MMMD日");
           } else {
-            return date.format("MMM-YY");
+            return date.format("YYYY年MMM");
           }
         }),
         datasets: [
