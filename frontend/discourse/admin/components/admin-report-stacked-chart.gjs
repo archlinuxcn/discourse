@@ -285,10 +285,10 @@ export default class AdminReportStackedChart extends Component {
     const date = this.#dateLabelMoment(label);
 
     if (timeUnit === "month") {
-      return date.format("MMM YYYY");
+      return date.format("YYYY年MMM");
     }
 
-    return date.format("D MMM");
+    return date.format("MMMD日");
   }
 
   #dateLabelMoment(value) {
