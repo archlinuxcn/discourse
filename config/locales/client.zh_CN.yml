@@ -7286,7 +7286,7 @@ zh_CN:
             view_on_github: "在 GitHub 上查看"
             update_check_failed: "更新检查失败——请确保 Sidekiq 正在运行。"
             update_available: "有更新可用： %{version}"
-            space_free: "%{size} 免费"
+            space_free: "%{size} 空闲"
             backups_size:
               other: "%{size} 备份 (%{count})"
             uploads_size: "%{size} 上传"
